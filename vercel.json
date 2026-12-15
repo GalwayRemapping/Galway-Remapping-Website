@@ -26,7 +26,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data:; form-action https://formspree.io; connect-src 'self'; frame-ancestors 'none';"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://*.googletagmanager.com https://googleads.g.doubleclick.net https://www.google.com https://www.google.ie https://*.google-analytics.com https://*.analytics.google.com; connect-src 'self' https://*.googletagmanager.com https://googleads.g.doubleclick.net https://www.google.com https://www.google.ie https://*.google-analytics.com https://*.analytics.google.com https://pagead2.googlesyndication.com; frame-src https://td.doubleclick.net https://*.googletagmanager.com; form-action https://formspree.io; frame-ancestors 'none';"
         }
       ]
     }
